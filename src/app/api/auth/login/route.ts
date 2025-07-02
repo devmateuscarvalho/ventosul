@@ -6,9 +6,28 @@ import jwt from 'jsonwebtoken';
 const prisma = new PrismaClient();
 const JWT_SECRET = process.env.JWT_SECRET || 'default_secret';
 
+const translations = {
+  'pt-BR': {
+    login: {
+      required: 'E-mail e senha são obrigatórios.',
+      invalid: 'E-mail ou senha inválidos.',
+      success: 'Login realizado com sucesso!'
+    }
+  },
+  'en-US': {
+    login: {
+      required: 'Email and password are required.',
+      invalid: 'Invalid email or password.',
+      success: 'Login successful!'
+    }
+  }
+} as const;
+
+type Lang = keyof typeof translations;
+
 export async function POST(req: NextRequest) {
   const { email, password, lang = 'pt-BR' } = await req.json();
-  const t = translations[lang] || translations['pt-BR'];
+  const t = translations[(lang as Lang) in translations ? lang as Lang : 'pt-BR'];
 
   if (!email || !password) {
     return NextResponse.json({ error: t.login.required }, { status: 400 });
@@ -27,21 +46,4 @@ export async function POST(req: NextRequest) {
   const token = jwt.sign({ id: user.id, email: user.email, role: user.role }, JWT_SECRET, { expiresIn: '7d' });
 
   return NextResponse.json({ message: t.login.success, token, user: { id: user.id, name: user.name, email: user.email, role: user.role } });
-}
-
-const translations = {
-  'pt-BR': {
-    login: {
-      required: 'E-mail e senha são obrigatórios.',
-      invalid: 'E-mail ou senha inválidos.',
-      success: 'Login realizado com sucesso!'
-    }
-  },
-  'en-US': {
-    login: {
-      required: 'Email and password are required.',
-      invalid: 'Invalid email or password.',
-      success: 'Login successful!'
-    }
-  }
-}; 
+} 
