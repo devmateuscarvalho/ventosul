@@ -27,7 +27,8 @@ type Lang = keyof typeof translations;
 
 export async function POST(req: NextRequest) {
   const { email, password, lang = 'pt-BR' } = await req.json();
-  const t = translations[(lang as Lang) in translations ? lang as Lang : 'pt-BR'];
+  const langKey = (typeof lang === 'string' && lang in translations ? lang : 'pt-BR') as Lang;
+  const t = translations[langKey];
 
   if (!email || !password) {
     return NextResponse.json({ error: t.login.required }, { status: 400 });

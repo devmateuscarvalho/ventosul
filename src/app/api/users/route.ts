@@ -5,11 +5,41 @@ import jwt from 'jsonwebtoken';
 const prisma = new PrismaClient();
 const JWT_SECRET = process.env.JWT_SECRET || 'default_secret';
 
+const translations = {
+  'pt-BR': {
+    users: {
+      unauthorized: 'Não autorizado. Faça login como admin.',
+      forbidden: 'Acesso restrito a administradores.',
+      invalidToken: 'Token inválido ou expirado.',
+      required: 'Todos os campos são obrigatórios.',
+      emailExists: 'Já existe um usuário com este e-mail.',
+      created: 'Usuário criado com sucesso!',
+      updated: 'Usuário atualizado com sucesso!',
+      deleted: 'Usuário deletado com sucesso!'
+    }
+  },
+  'en-US': {
+    users: {
+      unauthorized: 'Unauthorized. Please login as admin.',
+      forbidden: 'Access restricted to administrators.',
+      invalidToken: 'Invalid or expired token.',
+      required: 'All fields are required.',
+      emailExists: 'A user with this email already exists.',
+      created: 'User created successfully!',
+      updated: 'User updated successfully!',
+      deleted: 'User deleted successfully!'
+    }
+  }
+} as const;
+
+type Lang = keyof typeof translations;
+
 function getLang(req: NextRequest) {
   return req.headers.get('accept-language')?.split(',')[0] || 'pt-BR';
 }
 function getT(lang: string) {
-  return translations[lang as keyof typeof translations] || translations['pt-BR'];
+  const langKey = (typeof lang === 'string' && lang in translations ? lang : 'pt-BR') as Lang;
+  return translations[langKey];
 }
 async function getAdminUser(req: NextRequest, t: any) {
   const auth = req.headers.get('authorization');
@@ -76,31 +106,4 @@ export async function DELETE(req: NextRequest) {
   }
   await prisma.user.delete({ where: { id } });
   return NextResponse.json({ message: t.users.deleted });
-}
-
-const translations = {
-  'pt-BR': {
-    users: {
-      unauthorized: 'Não autorizado. Faça login como admin.',
-      forbidden: 'Acesso restrito a administradores.',
-      invalidToken: 'Token inválido ou expirado.',
-      required: 'Todos os campos são obrigatórios.',
-      emailExists: 'Já existe um usuário com este e-mail.',
-      created: 'Usuário criado com sucesso!',
-      updated: 'Usuário atualizado com sucesso!',
-      deleted: 'Usuário deletado com sucesso!'
-    }
-  },
-  'en-US': {
-    users: {
-      unauthorized: 'Unauthorized. Please login as admin.',
-      forbidden: 'Access restricted to administrators.',
-      invalidToken: 'Invalid or expired token.',
-      required: 'All fields are required.',
-      emailExists: 'A user with this email already exists.',
-      created: 'User created successfully!',
-      updated: 'User updated successfully!',
-      deleted: 'User deleted successfully!'
-    }
-  }
-}; 
+} 
