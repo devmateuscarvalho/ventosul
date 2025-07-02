@@ -1,0 +1,138 @@
+{
+  "header": {
+    "home": "Início",
+    "about": "Sobre",
+    "services": "Serviços",
+    "team": "Equipe",
+    "contact": "Contato",
+    "clientArea": "Área do Cliente"
+  },
+  "hero": {
+    "badge": "Excelência em Geociências",
+    "title": "Soluções em Geografia e Geologia",
+    "subtitle": "Serviços especializados para todas as etapas do seu projeto, com precisão, inovação e sustentabilidade.",
+    "cta": "Fale com um especialista"
+  },
+  "about": {
+    "badge": "Sobre a Ventosul",
+    "title": "Excelência e Expertise em Geociências",
+    "description": "A Ventosul é uma empresa especializada e independente, atuando nas diversas etapas de projetos geográficos e geológicos. Nossa equipe é formada por profissionais experientes, comprometidos com inovação, precisão e sustentabilidade.",
+    "mission": {
+      "title": "Missão",
+      "text": "Oferecer serviços de excelência em geociências, promovendo inovação e sustentabilidade."
+    },
+    "vision": {
+      "title": "Visão",
+      "text": "Ser referência nacional em soluções geográficas e geológicas."
+    },
+    "values": {
+      "title": "Valores",
+      "text": "Ética, compromisso, inovação e respeito ao meio ambiente."
+    }
+  },
+  "services": {
+    "title": "Nossos Serviços",
+    "topography": {
+      "badge": "Topografia",
+      "title": "Topografia e Georreferenciamento",
+      "desc": "Mapeamento preciso para obras, propriedades rurais e urbanas."
+    },
+    "geology": {
+      "badge": "Geologia",
+      "title": "Estudos Geológicos",
+      "desc": "Análise de solo, rochas e recursos naturais para diversos setores."
+    },
+    "remote": {
+      "badge": "Inovação",
+      "title": "Sensoriamento Remoto",
+      "desc": "Tecnologia de drones e satélites para monitoramento ambiental."
+    },
+    "environment": {
+      "badge": "Sustentabilidade",
+      "title": "Consultoria Ambiental",
+      "desc": "Projetos e laudos ambientais com responsabilidade e precisão."
+    }
+  },
+  "team": {
+    "title": "Nossa Equipe",
+    "ana": {
+      "name": "Ana Souza",
+      "role": "Geógrafa Sênior",
+      "desc": "Especialista em geoprocessamento e análise ambiental."
+    },
+    "carlos": {
+      "name": "Carlos Lima",
+      "role": "Geólogo Responsável",
+      "desc": "Experiência em estudos de solo e recursos minerais."
+    },
+    "marina": {
+      "name": "Marina Silva",
+      "role": "Engenheira Ambiental",
+      "desc": "Foco em sustentabilidade e consultoria ambiental."
+    }
+  },
+  "contact": {
+    "title": "Contato",
+    "namePlaceholder": "Seu nome",
+    "emailPlaceholder": "Seu e-mail",
+    "messagePlaceholder": "Sua mensagem",
+    "send": "Enviar",
+    "emailLabel": "Email",
+    "phoneLabel": "Telefone"
+  },
+  "footer": {
+    "slogan": "Excelência em Geociências",
+    "about": "Sobre",
+    "services": "Serviços",
+    "team": "Equipe",
+    "contact": "Contato",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram",
+    "rights": "Todos os direitos reservados"
+  },
+  "impact": {
+    "years": "Anos de experiência",
+    "projects": "Projetos realizados",
+    "clients": "Clientes atendidos",
+    "reports": "Relatórios técnicos",
+    "countries": "Países",
+    "professionals": "Profissionais"
+  },
+  "login": {
+    "title": "Acesso do Cliente",
+    "emailPlaceholder": "Seu e-mail",
+    "passwordPlaceholder": "Sua senha",
+    "button": "Entrar",
+    "loading": "Entrando...",
+    "noAccount": "Não tem uma conta?",
+    "createAccount": "Crie uma agora",
+    "success": "Login realizado com sucesso!",
+    "error": "Erro ao fazer login. Tente novamente."
+  },
+  "register": {
+    "title": "Criar Conta",
+    "namePlaceholder": "Seu nome",
+    "emailPlaceholder": "Seu e-mail",
+    "passwordPlaceholder": "Sua senha",
+    "button": "Registrar",
+    "loading": "Registrando...",
+    "haveAccount": "Já tem uma conta?",
+    "login": "Entrar",
+    "success": "Usuário criado com sucesso!",
+    "error": "Erro ao registrar. Tente novamente."
+  },
+  "admin": {
+    "dashboardTitle": "Painel Administrativo",
+    "dashboardDesc": "Bem-vindo! Aqui você pode gerenciar usuários e acessar recursos administrativos.",
+    "create": "Criar Usuário",
+    "update": "Atualizar Usuário",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Deletar",
+    "user": "Usuário",
+    "admin": "Administrador",
+    "role": "Papel",
+    "actions": "Ações",
+    "logout": "Sair"
+  }
+} 

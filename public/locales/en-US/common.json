@@ -1,0 +1,129 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "team": "Team",
+    "contact": "Contact",
+    "clientArea": "Client Area"
+  },
+  "hero": {
+    "badge": "Excellence in Geosciences",
+    "title": "Solutions in Geography and Geology",
+    "subtitle": "Specialized services for all stages of your project, with precision, innovation and sustainability.",
+    "cta": "Talk to a specialist"
+  },
+  "about": {
+    "badge": "About Ventosul",
+    "title": "Excellence and Expertise in Geosciences",
+    "description": "Ventosul is a specialized and independent company, operating in several stages of geographic and geological projects. Our team is made up of experienced professionals committed to innovation, precision and sustainability.",
+    "mission": {
+      "title": "Mission",
+      "text": "To offer excellent geoscience services, promoting innovation and sustainability."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "To be a national reference in geographic and geological solutions."
+    },
+    "values": {
+      "title": "Values",
+      "text": "Ethics, commitment, innovation and respect for the environment."
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "topography": {
+      "badge": "Topography",
+      "title": "Topography and Georeferencing",
+      "desc": "Accurate mapping for construction, rural and urban properties."
+    },
+    "geology": {
+      "badge": "Geology",
+      "title": "Geological Studies",
+      "desc": "Soil, rock and natural resources analysis for various sectors."
+    },
+    "remote": {
+      "badge": "Innovation",
+      "title": "Remote Sensing",
+      "desc": "Drone and satellite technology for environmental monitoring."
+    },
+    "environment": {
+      "badge": "Sustainability",
+      "title": "Environmental Consulting",
+      "desc": "Environmental projects and reports with responsibility and precision."
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "ana": {
+      "name": "Ana Souza",
+      "role": "Senior Geographer",
+      "desc": "Specialist in geoprocessing and environmental analysis."
+    },
+    "carlos": {
+      "name": "Carlos Lima",
+      "role": "Lead Geologist",
+      "desc": "Experience in soil studies and mineral resources."
+    },
+    "marina": {
+      "name": "Marina Silva",
+      "role": "Environmental Engineer",
+      "desc": "Focus on sustainability and environmental consulting."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "messagePlaceholder": "Your message",
+    "send": "Send",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone"
+  },
+  "footer": {
+    "slogan": "Excellence in Geosciences",
+    "about": "About",
+    "services": "Services",
+    "team": "Team",
+    "contact": "Contact",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram",
+    "rights": "All rights reserved"
+  },
+  "impact": {
+    "years": "Years of experience",
+    "projects": "Projects completed",
+    "clients": "Clients served",
+    "reports": "Technical reports",
+    "countries": "Countries",
+    "professionals": "Professionals"
+  },
+  "login": {
+    "title": "Client Access",
+    "emailPlaceholder": "Your email",
+    "passwordPlaceholder": "Your password",
+    "button": "Login",
+    "loading": "Logging in...",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create one now",
+    "success": "Login successful!",
+    "error": "Login failed. Please try again."
+  },
+  "register": {
+    "title": "Create Account",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "passwordPlaceholder": "Your password",
+    "button": "Register",
+    "loading": "Registering...",
+    "haveAccount": "Already have an account?",
+    "login": "Login",
+    "success": "User created successfully!",
+    "error": "Registration failed. Please try again."
+  },
+  "admin": {
+    "dashboardTitle": "Admin Dashboard",
+    "dashboardDesc": "Welcome! Here you can manage users and access admin resources.",
+    "logout": "Logout"
+  }
+} 
