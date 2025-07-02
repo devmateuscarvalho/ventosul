@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
   const t = translations[langKey];
 
   if (!email || !password) {
-    return NextResponse.json({ error: t.login.required }, { status: 400 });
+    return NextResponse.json({ error: t.login.required }, { status: 400 }); 
   }
 
   const user = await prisma.user.findUnique({ where: { email } });
