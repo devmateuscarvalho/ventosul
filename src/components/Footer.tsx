@@ -1,6 +1,6 @@
 'use client';
-import '../i18n';
 import { useTranslation } from 'react-i18next';
+import '../i18n';
 
 export default function Footer() {
   const { t } = useTranslation('common');
