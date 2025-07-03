@@ -102,7 +102,7 @@ export default function MapPage() {
                         <button className="mt-2 text-blue-600 hover:underline" onClick={() => setShowResult(false)}>Fechar</button>
                     </div>
                 )}
-                <Toaster position="top-center" richColors />
+                <Toaster position="top-center" richColors offset={72} />
             </section>
         </div>
     );
