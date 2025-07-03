@@ -97,31 +97,24 @@ export default function MapLeaflet() {
         }
     };
 
+    // Determinar passo atual
+    const step = !dateRange.from || !dateRange.to ? 1 : coords.length === 0 ? 2 : 3;
+
     return (
-        <div className="w-full max-w-3xl">
-            <MapContainer
-                center={[-23.55052, -46.633308]}
-                zoom={13}
-                style={{ height: "500px", width: "100%" }}
-                whenReady={() => { }}
-            >
-                <TileLayer
-                    attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
-                    url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-                />
-                <DrawControl setCoords={setCoords} />
-            </MapContainer>
-            <div className="mt-4 p-2 bg-gray-100 rounded">
-                <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-2">
+        <div className="w-full max-w-6xl flex flex-col md:flex-row gap-6">
+            {/* Coluna esquerda: seletor de data e passo a passo */}
+            <section className="md:w-1/4 w-full flex flex-col gap-4">
+                <div className="bg-white rounded shadow p-4 border">
+                    <h2 className="font-semibold mb-2">1. Selecione o intervalo de datas</h2>
                     <Popover open={open} onOpenChange={setOpen}>
                         <PopoverTrigger asChild>
-                            <Button variant="outline" className="w-[260px] justify-start text-left">
+                            <Button variant="outline" className="w-full justify-start text-left">
                                 {dateRange.from && dateRange.to
                                     ? `De: ${format(dateRange.from, "dd/MM/yyyy")} até ${format(dateRange.to, "dd/MM/yyyy")}`
                                     : "Selecione o intervalo de datas"}
                             </Button>
                         </PopoverTrigger>
-                        <PopoverContent align="start" className="w-auto p-0">
+                        <PopoverContent align="start" className="w-auto p-0 z-[9999]">
                             <Calendar
                                 mode="range"
                                 selected={dateRange}
@@ -147,13 +140,45 @@ export default function MapLeaflet() {
                         </PopoverContent>
                     </Popover>
                 </div>
-                <h2 className="font-semibold mb-2">Coordenadas do polígono selecionado:</h2>
-                {coords.length > 0 ? (
-                    <pre>{JSON.stringify(result, null, 2)}</pre>
-                ) : (
-                    <span className="text-gray-500">Nenhum polígono selecionado.</span>
+                {!(dateRange.from && dateRange.to && coords.length > 0) && (
+                    <div className="bg-gray-100 rounded shadow p-3 border mt-2 text-sm">
+                        <div className="flex items-center gap-2 mb-1">
+                            <span className={`rounded-full w-5 h-5 flex items-center justify-center text-white text-xs font-bold ${step === 1 ? 'bg-blue-600' : 'bg-gray-300'}`}>1</span>
+                            <span className={step === 1 ? 'font-bold text-blue-700' : 'text-gray-700'}>Selecione o intervalo de datas</span>
+                        </div>
+                        <div className="flex items-center gap-2 mb-1">
+                            <span className={`rounded-full w-5 h-5 flex items-center justify-center text-white text-xs font-bold ${step === 2 ? 'bg-blue-600' : 'bg-gray-300'}`}>2</span>
+                            <span className={step === 2 ? 'font-bold text-blue-700' : 'text-gray-700'}>Selecione um polígono no mapa</span>
+                        </div>
+                    </div>
                 )}
-            </div>
+            </section>
+            {/* Coluna central: mapa */}
+            <section className="md:w-2/4 w-full flex flex-col gap-4">
+                <MapContainer
+                    center={[-23.55052, -46.633308]}
+                    zoom={13}
+                    style={{ height: "500px", width: "100%" }}
+                    whenReady={() => { }}
+                >
+                    <TileLayer
+                        attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
+                        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+                    />
+                    <DrawControl setCoords={setCoords} />
+                </MapContainer>
+            </section>
+            {/* Coluna direita: resultado */}
+            <section className="md:w-1/4 w-full flex flex-col gap-4">
+                <div className="mt-0 p-2 bg-gray-100 rounded shadow border">
+                    <h2 className="font-semibold mb-2">Resultado:</h2>
+                    {coords.length > 0 && dateRange.from && dateRange.to ? (
+                        <pre>{JSON.stringify(result, null, 2)}</pre>
+                    ) : (
+                        <span className="text-gray-500">Selecione o intervalo de datas e desenhe um polígono para ver o resultado.</span>
+                    )}
+                </div>
+            </section>
         </div>
     );
 } 
