@@ -101,8 +101,8 @@ export default function MapLeaflet({ setShowResult, setResult, dateRange, onPoly
     return (
         <div className="w-full h-full">
             <MapContainer
-                center={[-14.2350, -56]}
-                zoom={4}
+                center={[-14.2350, -52]}
+                zoom={5.3}
                 style={{ height: "100%", width: "100%" }}
                 whenReady={() => { }}
             >
