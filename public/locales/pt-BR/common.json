@@ -5,7 +5,8 @@
     "services": "Serviços",
     "team": "Equipe",
     "contact": "Contato",
-    "clientArea": "Área do Cliente"
+    "clientArea": "Área do Cliente",
+    "map": "Mapa"
   },
   "hero": {
     "badge": "Excelência em Geociências",
@@ -135,4 +136,4 @@
     "actions": "Ações",
     "logout": "Sair"
   }
-} 
+}

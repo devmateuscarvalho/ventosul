@@ -5,7 +5,8 @@
     "services": "Services",
     "team": "Team",
     "contact": "Contact",
-    "clientArea": "Client Area"
+    "clientArea": "Client Area",
+    "map": "Map"
   },
   "hero": {
     "badge": "Excellence in Geosciences",
@@ -126,4 +127,4 @@
     "dashboardDesc": "Welcome! Here you can manage users and access admin resources.",
     "logout": "Logout"
   }
-} 
+}

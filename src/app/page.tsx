@@ -1,14 +1,10 @@
-import { Card } from "../components/ui/card";
-import { Button } from "../components/ui/button";
-import { Avatar } from "../components/ui/avatar";
-import { Badge } from "../components/ui/badge";
-import { Separator } from "../components/ui/separator";
-import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
+import ContactSection from "@/components/ContactSection";
+import HeroSection from "@/components/HeroSection";
+import ImpactSection from "@/components/ImpactSection";
 import ServicesSection from "@/components/ServicesSection";
 import TeamSection from "@/components/TeamSection";
-import ContactSection from "@/components/ContactSection";
-import ImpactSection from "@/components/ImpactSection";
+import { Separator } from "../components/ui/separator";
 
 export default function Home() {
   return (

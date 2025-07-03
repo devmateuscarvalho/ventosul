@@ -1,11 +1,11 @@
 'use client';
-import '../i18n';
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
-import { useTranslation } from 'react-i18next';
-import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import '../i18n';
 
 const LANGUAGES = [
   { code: 'pt-BR', label: 'Português (Brasil)', flag: '/br.svg' },
@@ -28,16 +28,17 @@ export default function Header() {
     { label: t('header.services'), href: "/#servicos" },
     { label: t('header.team'), href: "/#equipe" },
     { label: t('header.contact'), href: "/#contato" },
+    { label: t('header.map'), href: "/map" },
   ];
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur border-b border-gray-200 shadow-md">
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
-      <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2">
           <span className="font-extrabold text-2xl text-blue-800 tracking-tight">Ventosul</span>
           <div className="flex flex-col">
-          <span className="font-semibold text-xs text-gray-500">Consultoria</span>
-          <span className="font-semibold text-xs text-gray-500">Geoambiental</span>
+            <span className="font-semibold text-xs text-gray-500">Consultoria</span>
+            <span className="font-semibold text-xs text-gray-500">Geoambiental</span>
           </div>
         </div>
         <ul className="flex gap-2 sm:gap-6 items-center">
@@ -99,8 +100,8 @@ export function ClientHeader() {
         <div className="flex items-center gap-2">
           <span className="font-extrabold text-2xl text-blue-800 tracking-tight">Ventosul</span>
           <div className="flex flex-col">
-          <span className="font-semibold text-xs text-gray-500">Consultoria</span>
-          <span className="font-semibold text-xs text-gray-500">Geoambiental</span>
+            <span className="font-semibold text-xs text-gray-500">Consultoria</span>
+            <span className="font-semibold text-xs text-gray-500">Geoambiental</span>
           </div>
         </div>
         <div className="flex items-center gap-4 ml-auto">
