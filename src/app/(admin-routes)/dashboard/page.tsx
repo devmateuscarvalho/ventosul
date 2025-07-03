@@ -1,9 +1,8 @@
 'use client';
-import '@/i18n';
-import { useTranslation } from 'react-i18next';
-import { useEffect, useState } from 'react';
-import { Button } from '@/components/ui/button';
 import { ClientHeader } from '@/components/Header';
+import '@/i18n';
+import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 const demoMetrics = [
   { label: 'Áreas Georreferenciadas', value: 128, icon: '🗺️' },
